@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+/*import { useState, useEffect } from "react";
 
 function useLocalStorage(key: string, initialValue: any) {
 const [storedValue, setStoredValue] = useState(() => {
@@ -23,4 +23,10 @@ console.error(error);
 return [storedValue, setStoredValue];
 }
 
-export default useLocalStorage;
+*/
+import { useParams } from "react-router-dom";
+
+export default function ProjectDetailsPage() {
+const { projectId } = useParams<{ projectId: string }>();
+return <div>Project Details Page: {projectId}</div>;
+}
